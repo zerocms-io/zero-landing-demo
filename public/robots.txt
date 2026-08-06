@@ -1,0 +1,8 @@
+# This is a demo site and is kept out of search results.
+#
+# The exclusion is enforced by <meta name="robots" content="noindex, nofollow">
+# on every page (see src/layouts/BaseLayout.astro). Crawling is deliberately
+# allowed here: a crawler blocked by robots.txt never fetches the page, so it
+# never sees the noindex and can still list the URL from external links.
+User-agent: *
+Allow: /
