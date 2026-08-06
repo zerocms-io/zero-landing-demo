@@ -4,6 +4,10 @@ A public demo site for **[Zero](https://www.zerocms.io)** — the CMS that turns
 
 This project is a marketing site (landing page, composable MDX pages, and a set of MDX guides) built with [Astro 7](https://astro.build) and [content collections](https://docs.astro.build/en/guides/content-collections/). Every piece of content on the site — hero copy, features, testimonials, FAQs, team members, and long-form guides — is defined as a content collection and can be managed and updated through Zero.
 
+## Try it yourself
+
+[View the live site](https://pip-demo.zerocms.io) or [try editing the site in Zero](https://go.zerocms.io/demo?site=marketing) (demo, no signup required).
+
 ## No integration required
 
 Zero reads your existing content collections directly. There is:
